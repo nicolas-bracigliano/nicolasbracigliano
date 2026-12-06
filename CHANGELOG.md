@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.16](https://github.com/nicolas-bracigliano/nicolasbracigliano/compare/v1.26.15...v1.26.16) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update dependency astro to v7.4.14 ([#333](https://github.com/nicolas-bracigliano/nicolasbracigliano/issues/333)) ([9825fef](https://github.com/nicolas-bracigliano/nicolasbracigliano/commit/9825fef7a545bd4c130fd8f49f968a6c22b14746))
+
 ## [1.26.15](https://github.com/nicolas-bracigliano/nicolasbracigliano/compare/v1.26.14...v1.26.15) (2026-12-06)
 
 
