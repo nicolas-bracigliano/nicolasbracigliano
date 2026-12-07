@@ -56,7 +56,7 @@
     "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "3.7.7",
     "astro": "7.4.14",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
