@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.17](https://github.com/nicolas-bracigliano/nicolasbracigliano/compare/v1.26.16...v1.26.17) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency sharp to v0.35.6 ([#334](https://github.com/nicolas-bracigliano/nicolasbracigliano/issues/334)) ([48cf11c](https://github.com/nicolas-bracigliano/nicolasbracigliano/commit/48cf11cd05d8315ddb5b6e61967d0b71c8ebc5a1))
+
 ## [1.26.16](https://github.com/nicolas-bracigliano/nicolasbracigliano/compare/v1.26.15...v1.26.16) (2026-12-06)
 
 
