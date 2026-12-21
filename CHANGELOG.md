@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.26.17](https://github.com/nicolas-bracigliano/nicolasbracigliano/compare/v1.26.16...v1.26.17) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update astrojs integrations ([#342](https://github.com/nicolas-bracigliano/nicolasbracigliano/issues/342)) ([b0df197](https://github.com/nicolas-bracigliano/nicolasbracigliano/commit/b0df197d083c455de950519943744b0b8725ea60))
+* **deps:** update dependency astro to v7.5.1 ([#343](https://github.com/nicolas-bracigliano/nicolasbracigliano/issues/343)) ([6d48ecd](https://github.com/nicolas-bracigliano/nicolasbracigliano/commit/6d48ecd64c0397b83fd9c6133c561a6c244a6177))
+* **deps:** update dependency astro to v7.5.2 ([#347](https://github.com/nicolas-bracigliano/nicolasbracigliano/issues/347)) ([24255d0](https://github.com/nicolas-bracigliano/nicolasbracigliano/commit/24255d04c404d637b2519c00ab4282e0172b21f5))
+* **deps:** update dependency sharp to v0.35.6 ([#334](https://github.com/nicolas-bracigliano/nicolasbracigliano/issues/334)) ([48cf11c](https://github.com/nicolas-bracigliano/nicolasbracigliano/commit/48cf11cd05d8315ddb5b6e61967d0b71c8ebc5a1))
+
 ## [1.26.16](https://github.com/nicolas-bracigliano/nicolasbracigliano/compare/v1.26.15...v1.26.16) (2026-12-06)
 
 
